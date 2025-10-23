@@ -1,0 +1,199 @@
+/* Burger menu styles */
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.burger-menu span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 3px 0;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+/* Mobile styles*/
+@media (max-width: 768px) {
+  /* Burger menu */
+  .burger-menu {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 80px;
+    right: -100%;
+    width: 250px;
+    height: calc(100vh - 80px);
+    background: rgba(45, 27, 78, 0.95);
+    backdrop-filter: blur(10px);
+    transition: right 0.3s ease;
+    z-index: 1000;
+    border-radius: 0 0 0 20px;
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .nav-menu ul {
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 25px;
+    justify-content: flex-start;
+    display: flex;
+    margin: 0;
+    list-style: none;
+  }
+
+  .nav-link {
+    font-size: 1.2rem;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: block;
+    width: 100%;
+    color: white;
+    text-decoration: none;
+  }
+
+  .header-logo-nav {
+    position: relative;
+  }
+
+  /* Burger animation when active */
+  .burger-menu.active span:nth-child(1) {
+    transform: rotate(-45deg) translate(-5px, 6px);
+  }
+
+  .burger-menu.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger-menu.active span:nth-child(3) {
+    transform: rotate(45deg) translate(-5px, -6px);
+  }
+
+  /* Landing page heading - LEFT ALIGNED */
+  .section_overskrift {
+    margin-top: 120px !important;
+    margin-bottom: 300px !important;
+    padding: 0 20px !important;
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .section_overskrift h1 {
+    font-size: 4rem !important;
+    margin-top: 200px !important;
+    animation: fadeInUp 1s ease-out;
+    text-shadow: 2px 2px 4px black !important;
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .section_overskrift p {
+    font-size: 1.5rem !important;
+    margin-top: 0px !important;
+    animation: fadeInUp 1.2s ease-out;
+    opacity: 0.9;
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  /* CTA button mobile */
+  .cta-downloadapp {
+    margin: 120px auto 0 auto;
+    padding: 15px;
+    max-width: 280px;
+    gap: 15px;
+  }
+
+  .qr_img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+  }
+
+  .cta_titel {
+    font-size: 1rem;
+  }
+
+  .cta_undertitel {
+    font-size: 0.8rem;
+  }
+
+  /* Section paragraphs mobile */
+  .section_1_paragraph,
+  .section_2_paragraph {
+    display: flex !important;
+    flex-direction: column !important;
+    margin: 80px 20px;
+    gap: 30px;
+    max-width: 100%;
+  }
+
+  .section_1_paragraph > div:first-child {
+    order: 1 !important;
+  }
+
+  .section_1_paragraph > div:last-child {
+    order: 2 !important;
+  }
+
+  .section_2_paragraph > div:first-child {
+    order: 1 !important;
+  }
+
+  .section_2_paragraph > div:last-child {
+    order: 2 !important;
+  }
+  .section-text {
+    max-width: 100%;
+  }
+
+  .section-img {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .section-text h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .section-text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  /* Scroll arrow mobile */
+  .scroll-arrow {
+    bottom: 20px;
+    font-size: 1.5rem;
+  }
+
+  /* Footer mobile */
+  footer {
+    padding: 20px;
+    margin-top: 50px;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}

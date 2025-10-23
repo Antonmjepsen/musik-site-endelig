@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <link rel="icon" type="image/jpg" href="Billeder/favicon.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="general.css" />
+    <link rel="stylesheet" href="mobilstyles/mobilstyleplaylister.css" />
+    <title>Playlister</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-logo-nav">
+        <img
+          class="logo"
+          src="Billeder/logo_no_background.png"
+          alt="mit logo"
+        />
+
+        <button class="burger-menu" id="burger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-menu" id="nav-menu">
+          <ul>
+            <li><a class="nav-link" href="index.html">Forside</a></li>
+            <li><a class="nav-link" href="udforsk.html">Udforsk</a></li>
+            <li><a class="nav-link" href="vores_valg.html">Vores valg</a></li>
+            <li>
+              <a class="nav-link active" href="playlister.html">Playlister</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="h1-playlister">
+        <h1>Vores udvalg af playlister</h1>
+      </div>
+      <div class="playlist-container">
+        <div class="playlist-item">
+          <img
+            src="Playlistbilleder/Iredescent.webp"
+            alt="Playlist 1"
+            class="playlist-image"
+          />
+          <h2 class="playlist-title">playlist 1</h2>
+        </div>
+        <div class="playlist-item">
+          <img
+            src="Playlistbilleder/Playlist2.webp"
+            alt="Playlist 2"
+            class="playlist-image"
+          />
+          <h2 class="playlist-title">playlist 2</h2>
+        </div>
+        <div class="playlist-item">
+          <img
+            src="Playlistbilleder/playlist3.webp"
+            alt="Playlist 3"
+            class="playlist-image"
+          />
+          <h2 class="playlist-title">playlist 3</h2>
+        </div>
+        <div class="playlist-item">
+          <img
+            src="Playlistbilleder/playlist4.webp"
+            alt="Playlist 4"
+            class="playlist-image"
+          />
+          <h2 class="playlist-title">playlist 4</h2>
+        </div>
+        <div class="playlist-item">
+          <img
+            src="Playlistbilleder/Platlist5.webp"
+            alt="Playlist 5"
+            class="playlist-image"
+          />
+          <h2 class="playlist-title">playlist 5</h2>
+        </div>
+        <div class="playlist-item">
+          <img
+            src="Playlistbilleder/Playlist6.webp"
+            alt="Playlist 6"
+            class="playlist-image"
+          />
+          <h2 class="playlist-title">playlist 6</h2>
+        </div>
+        <div class="playlist-item">
+          <img
+            src="Playlistbilleder/playlist7.webp"
+            alt="Playlist 7"
+            class="playlist-image"
+          />
+          <h2 class="playlist-title">playlist 7</h2>
+        </div>
+        <div class="playlist-item">
+          <img
+            src="Playlistbilleder/Playlist8.webp"
+            alt="Playlist 8"
+            class="playlist-image"
+          />
+          <h2 class="playlist-title">playlist 8</h2>
+        </div>
+      </div>
+    </main>
+    <script>
+      const burgerMenu = document.getElementById("burger-menu");
+      const navMenu = document.getElementById("nav-menu");
+
+      burgerMenu.addEventListener("click", () => {
+        burgerMenu.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+
+      // Close menu when clicking on a link
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          burgerMenu.classList.remove("active");
+          navMenu.classList.remove("active");
+        });
+      });
+    </script>
+    <footer>
+      <p>© 2024 Listenin. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

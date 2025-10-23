@@ -1,0 +1,162 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/************ Header & Navigation *********************/
+header {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  width: 100%;
+  z-index: 9999;
+  background-color: rgba(45, 27, 78, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 10px 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+body {
+  background: radial-gradient(
+    circle at center,
+    #2d1b4e 0%,
+    #1a0b2e 50%,
+    #0a0512 100%
+  );
+  margin-top: 80px;
+  padding-top: 0;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1.2rem;
+}
+.nav-link {
+  color: rgb(255, 255, 255);
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: bold;
+  border-radius: 5px;
+  margin: 4px;
+  padding: 6px 12px;
+  text-decoration: none;
+  transition: background-color 0.4s, color 0.4s;
+}
+.nav-link:hover {
+  background-color: rgb(200, 200, 200);
+  color: black;
+}
+.logo {
+  width: 100px;
+  height: auto;
+  display: block;
+  margin-right: 20px;
+}
+
+.header-logo-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+nav {
+  flex: 1;
+}
+.nav-link.active {
+  background: linear-gradient(135deg, #6b46c1, #8b5cf6, #a855f7);
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.nav-link.active:hover {
+  background: linear-gradient(135deg, #8b5cf6, #a855f7, #c084fc);
+  color: white;
+}
+
+/************ Header & Navigation end *********************/
+
+p {
+  font-family: "Zalando Sans", sans-serif;
+  font-size: large;
+  line-height: 1.5;
+}
+
+.section-img {
+  width: 500px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+h3 {
+  font-family: "Zalando Sans Condensed", sans-serif;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  margin-top: 50px;
+  font-size: 2rem;
+}
+.h3-boxed {
+  font-family: "Zalando Sans Condensed", sans-serif;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  margin-top: 50px;
+  font-size: 2rem;
+}
+
+.h3-grid {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: white;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* Scroll arrow */
+.scroll-arrow {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 3rem;
+  animation: bounce 2s infinite;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+  z-index: 100;
+  cursor: pointer;
+}
+
+.scroll-arrow.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  40% {
+    transform: translateX(-50%) translateY(-10px);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-5px);
+  }
+}
+
+/* Scroll arrow end */

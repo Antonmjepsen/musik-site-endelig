@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <link rel="icon" type="image/jpg" href="Billeder/favicon.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mobilstyles/mobilstyleudforsk.css" />
+    <link rel="stylesheet" href="general.css" />
+
+    <title>Udforsk</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-logo-nav">
+        <img
+          class="logo"
+          src="Billeder/logo_no_background.png"
+          alt="mit logo"
+        />
+
+        <button class="burger-menu" id="burger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu">
+          <ul>
+            <li><a class="nav-link" href="index.html">Forside</a></li>
+            <li><a class="nav-link active" href="udforsk.html">Udforsk</a></li>
+            <li><a class="nav-link" href="vores_valg.html">Vores valg</a></li>
+            <li><a class="nav-link" href="playlister.html">Playlister</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="section_1_paragraph">
+        <div class="section-text">
+          <h1>Find ny musik som aldrig før!</h1>
+          <p>
+            At finde musik på vores side er mere end bare at søge – det handler
+            om at stemme ind på dit humør og dine sanser. Uanset om du leder
+            efter lyde, der giver dig energi, melodier, der skaber ro i sindet,
+            eller rytmer, der tænder din fantasi, hjælper vores platform dig med
+            at opdage musik, der resonerer med, hvordan du har det i øjeblikket.
+            Ved at udforske gennem følelser, stemninger og sanseindtryk kan du
+            finde musik, der ikke kun spiller i dine ører, men som taler til
+            hele dit væsen.
+          </p>
+        </div>
+        <div>
+          <img
+            class="section-img"
+            src="Billeder/Mandmusik.webp"
+            alt="mand der lytter til musik"
+          />
+        </div>
+      </section>
+      <h3>Sæt dine sanser på prøve</h3>
+      <section class="fotogrid">
+        <div class="sense-item">
+          <img src="Billeder/hearing.png" alt="ører" />
+          <h4>Hørelse</h4>
+        </div>
+        <div class="sense-item">
+          <img src="Billeder/eye.png" alt="et øje" />
+          <h4>Syn</h4>
+        </div>
+        <div class="sense-item">
+          <img src="Billeder/nose.png" alt="en næse" />
+          <h4>Lugt</h4>
+        </div>
+        <div class="fotogrid-4-5">
+          <div class="sense-item">
+            <img src="Billeder/mund.png" alt="en mund" />
+            <h4>Smag</h4>
+          </div>
+          <div class="sense-item">
+            <img src="Billeder/hand.png" alt="en hånd" />
+            <h4>Følelse</h4>
+          </div>
+        </div>
+      </section>
+
+      <h3>Hvilket humør er du i idag?</h3>
+      <section class="fotogrid">
+        <div class="mood-item">
+          <img src="Billeder/boredom.png" alt="kedsomhed" />
+          <h4>Kedsomhed</h4>
+        </div>
+        <div class="mood-item">
+          <img src="Billeder/sadness.png" alt="ked af det" />
+          <h4>Trist</h4>
+        </div>
+        <div class="mood-item">
+          <img src="Billeder/anger.png" alt="sur" />
+          <h4>Vred</h4>
+        </div>
+        <div class="fotogrid-4-5">
+          <div class="mood-item">
+            <img src="Billeder/happy.png" alt="glad" />
+            <h4>Glad</h4>
+          </div>
+          <div class="mood-item">
+            <img src="Billeder/curiosity.png" alt="nysgerrig" />
+            <h4>Nysgerrig</h4>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script>
+      const burgerMenu = document.getElementById("burger-menu");
+      const navMenu = document.getElementById("nav-menu");
+
+      burgerMenu.addEventListener("click", () => {
+        burgerMenu.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          burgerMenu.classList.remove("active");
+          navMenu.classList.remove("active");
+        });
+      });
+    </script>
+    <footer>
+      <p>© 2024 Your Listenin. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

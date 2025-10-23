@@ -1,0 +1,256 @@
+/* Section 1 */
+
+.section_1_paragraph {
+  font-family: "Zalando Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 1200px;
+  font-size: large;
+  margin-top: 200px;
+}
+
+.section-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  max-width: 500px;
+  color: white;
+  border: 2px solid grey;
+  border-radius: 12px;
+  padding: 20px;
+  background: linear-gradient(135deg, #6b46c1, #8b5cf6, #a855f7);
+  margin-top: 70px;
+}
+
+.section-text h2 {
+  font-family: "Zalando Sans SemiExpanded", sans-serif;
+  margin-bottom: 30px;
+}
+.section-text h1 {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  margin-bottom: 30px;
+}
+/*section 1 end*/
+/* Section 2 */
+
+.section_2_paragraph {
+  font-family: "Zalando Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 1200px;
+  font-size: large;
+  flex-direction: row-reverse;
+  margin-top: 200px;
+}
+
+.section-text h2 {
+  font-family: "Zalando Sans SemiExpanded", sans-serif;
+}
+
+/*section 2 end
+
+/* landingpage Overskrift */
+.section_overskrift {
+  margin-top: 120px;
+  margin-left: 200px;
+  margin-bottom: 150px;
+  color: white;
+}
+.section_overskrift h1 {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-size: 7rem;
+  margin-top: 200px;
+  animation: fadeInUp 1s ease-out;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.section_overskrift p {
+  margin-top: 0px;
+  font-size: 3rem;
+  animation: fadeInUp 1.2s ease-out;
+  opacity: 0.9;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* landingpage overskrift end*/
+
+/* CTA qr button */
+.cta-downloadapp {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(135deg, #6b46c1, #8b5cf6, #a855f7);
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+  width: fit-content;
+  margin-left: 750px;
+  margin-top: 200px;
+  animation: pulse 2s infinite;
+  box-shadow: 0 6px 20px rgba(107, 70, 193, 0.6);
+}
+@keyframes pulse {
+  0% {
+    box-shadow: 0 6px 20px rgba(107, 70, 193, 0.3);
+  }
+  50% {
+    box-shadow: 0 8px 25px rgba(107, 70, 193, 0.6);
+    transform: scale(1.02);
+  }
+  100% {
+    box-shadow: 0 6px 20px rgba(107, 70, 193, 0.3);
+  }
+}
+
+.qr_img {
+  width: 100px;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+.cta-text-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.cta_titel {
+  font-size: 1.1rem;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: bold;
+}
+
+.cta_undertitel {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-weight: normal;
+  font-size: 0.8rem;
+}
+
+/* CTA qr button end */
+
+/* fotogrid */
+
+.sense-item,
+.mood-item {
+  background: linear-gradient(135deg, #6b46c1, #8b5cf6, #a855f7);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+}
+
+.sense-item:hover,
+.mood-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(107, 70, 193, 0.4);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.sense-item img,
+.mood-item img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  filter: brightness(1.2);
+  border-radius: 15px;
+}
+
+.sense-item h4,
+.mood-item h4 {
+  color: white;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-size: 1.1rem;
+  margin: 0;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.fotogrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 30px;
+  max-width: 900px;
+  margin: 60px auto;
+}
+
+.fotogrid-4-5 {
+  grid-column: 1 / 4;
+  grid-row: 2;
+  display: flex;
+  gap: 30px;
+  height: 100%;
+}
+.fotogrid-4-5 .sense-item,
+.fotogrid-4-5 .mood-item {
+  flex: 1;
+}
+
+/* fotogrid end */
+
+/*vores valg kasser*/
+.valg-boxes {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin: 60px auto;
+  max-width: 1400px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+.valg-box {
+  flex: 1;
+  min-width: 220px;
+  max-width: 280px;
+  padding: 30px 25px;
+  background: linear-gradient(135deg, #6b46c1, #8b5cf6, #a855f7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.valg-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+.valg-box h4 {
+  font-size: 1.4rem;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: #fff;
+}
+
+/*vores valg kasser end*/
+
+/*playlist kasser*/

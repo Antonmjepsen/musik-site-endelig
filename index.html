@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <link rel="icon" type="image/jpg" href="Billeder/favicon.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="general.css" />
+    <link rel="stylesheet" href="mobilstyles/mobilstyleindex.css" />
+
+    <title>Forside</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-logo-nav">
+        <img
+          class="logo"
+          src="Billeder/logo_no_background.png"
+          alt="mit logo"
+        />
+
+        <button class="burger-menu" id="burger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-menu" id="nav-menu">
+          <ul>
+            <li><a class="nav-link active" href="index.html">Forside</a></li>
+            <li><a class="nav-link" href="udforsk.html">Udforsk</a></li>
+            <li><a class="nav-link" href="vores_valg.html">Vores valg</a></li>
+            <li><a class="nav-link" href="playlister.html">Playlister</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="scroll-arrow">
+      <span>↓</span>
+    </div>
+    <main>
+      <section class="section_overskrift">
+        <h1>Listenin</h1>
+        <p>Udforsk ny musik som aldrig før!</p>
+        <div class="cta-downloadapp">
+          <img class="qr_img" src="Billeder/qrkode.webp" alt="qr kode" />
+          <div class="cta_text_container">
+            <span class="cta_text cta_titel">Download appen her!</span>
+            <span class="cta_text cta_undertitel"
+              >Scan QR koden og kom igang idag</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section_1_paragraph">
+        <div class="section-text">
+          <h2>Hvem er vi?</h2>
+          <p>
+            Vi er et fællesskab af musikelskere, der tror på, at lyd er mere end
+            noget, du hører – det er noget, du mærker, ser og oplever med alle
+            dine sanser. Vores passion er at udforske, hvordan musik forbinder
+            mennesker, vækker følelser og skaber minder. Uanset om det er
+            rytmen, der får din krop til at bevæge sig, teksterne, der taler til
+            dit hjerte, eller vibrationerne, der vækker din sjæl, fejrer vi hele
+            spektret af lytteoplevelser. Gennem vores platform inviterer vi dig
+            til at opdage musikken på dybere og mere meningsfulde måder og til
+            at slutte dig til os i at omfavne lyd som en sanselig rejse.
+          </p>
+        </div>
+        <div>
+          <img
+            class="section-img"
+            src="Billeder/Kvinde1.webp"
+            alt="billede af Kvinde1"
+          />
+        </div>
+      </section>
+      <section class="section_2_paragraph">
+        <div class="section-text">
+          <h2>Hvad kan du finde på Listinin?</h2>
+          <p>
+            På vores hjemmeside finder du et univers skabt til at udforske
+            musikken i alle dens former. Her kan du opdage kuraterede
+            playlister, der passer til ethvert humør, artikler og fortællinger,
+            der dykker ned i lydens verden, samt anbefalinger, der guider dig
+            til nye kunstnere og genrer. Vi deler også indsigter i, hvordan
+            musik spiller sammen med dine sanser, så du kan opleve lytning på
+            nye og uventede måder. Uanset om du er her for at slappe af, finde
+            inspiration eller udvide dine musikalske horisonter, tilbyder vores
+            side en rejse, der inviterer dig til at forbinde dig dybere med
+            lyden.
+          </p>
+        </div>
+        <div>
+          <img
+            class="section-img"
+            src="Billeder/Kvinde2.webp"
+            alt="billede af Kvinde2"
+          />
+        </div>
+      </section>
+    </main>
+
+    <script>
+      window.addEventListener("scroll", function () {
+        const arrow = document.querySelector(".scroll-arrow");
+        if (window.scrollY > 100) {
+          arrow.classList.add("hidden");
+        } else {
+          arrow.classList.remove("hidden");
+        }
+      });
+
+      document
+        .querySelector(".scroll-arrow")
+        .addEventListener("click", function () {
+          window.scrollBy({
+            top: window.innerHeight,
+            behavior: "smooth",
+          });
+        });
+    </script>
+    <script>
+      const burgerMenu = document.getElementById("burger-menu");
+      const navMenu = document.getElementById("nav-menu");
+
+      burgerMenu.addEventListener("click", () => {
+        burgerMenu.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+
+      // Close menu when clicking on a link
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          burgerMenu.classList.remove("active");
+          navMenu.classList.remove("active");
+        });
+      });
+    </script>
+    <footer>
+      <p>© 2024 Listinin. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

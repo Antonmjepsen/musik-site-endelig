@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <link rel="icon" type="image/jpg" href="Billeder/favicon.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mobilstyles/mobilstylevoresvalg.css" />
+    <link rel="stylesheet" href="general.css" />
+
+    <title>Vores valg</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-logo-nav">
+        <img
+          class="logo"
+          src="Billeder/logo_no_background.png"
+          alt="mit logo"
+        />
+
+        <button class="burger-menu" id="burger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu">
+          <ul>
+            <li><a class="nav-link" href="index.html">Forside</a></li>
+            <li><a class="nav-link" href="udforsk.html">Udforsk</a></li>
+            <li>
+              <a class="nav-link active" href="vores_valg.html">Vores valg</a>
+            </li>
+            <li><a class="nav-link" href="playlister.html">Playlister</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="section_1_paragraph">
+        <div class="section-text">
+          <h1>Nøje udvalgt musik fundet af professionelle</h1>
+          <p>
+            Vores univers rummer et bredt udvalg af kunstnere, musik og sange,
+            der spænder fra de nyeste talenter til etablerede navne. Vi samler
+            genrer på tværs af lyd og stemning, så du kan finde alt fra rolige,
+            atmosfæriske melodier til energiske beats, der får kroppen til at
+            bevæge sig. Hvert nummer er udvalgt med fokus på at skabe en
+            sanselig lytteoplevelse, hvor du kan opdage nye favoritter og
+            samtidig genfinde de klassikere, der altid rammer hjertet. Vores mål
+            er at give dig en mangfoldig og inspirerende rejse gennem musikkens
+            verden.
+          </p>
+        </div>
+        <div class="section-img-small">
+          <img src="Billeder/Makinmusic.webp" alt="Makinmusic" />
+        </div>
+      </section>
+      <h3 class="h3-boxed">
+        Find herunder et udvalg af musik, kunstnere, og album skabt af
+        musikelskere til musikelskere.
+      </h3>
+      <h3 class="h3-grid">Album</h3>
+      <section class="valg-boxes">
+        <a href="#" class="valg-box">
+          <h4>Album 1</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Album 2</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Album 3</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Album 4</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Album 5</h4>
+        </a>
+      </section>
+      <h3 class="h3-grid">Kunstnere</h3>
+      <section class="valg-boxes">
+        <a href="#" class="valg-box">
+          <h4>Kunstner1</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Kunstner2</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Kunstner3</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Kunstner4</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Kunstner5</h4>
+        </a>
+      </section>
+      <h3 class="h3-grid">Sange</h3>
+      <section class="valg-boxes">
+        <a href="#" class="valg-box">
+          <h4>Sang 1</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Sang 2</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Sang 3</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Sang 4</h4>
+        </a>
+        <a href="#" class="valg-box">
+          <h4>Sang 5</h4>
+        </a>
+      </section>
+    </main>
+    <script>
+      const burgerMenu = document.getElementById("burger-menu");
+      const navMenu = document.getElementById("nav-menu");
+
+      burgerMenu.addEventListener("click", () => {
+        burgerMenu.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          burgerMenu.classList.remove("active");
+          navMenu.classList.remove("active");
+        });
+      });
+    </script>
+    <footer>
+      <p>© 2024 Listenin. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
